@@ -21,12 +21,19 @@ A more detailed description can be found in the Dimple User Manual, which can be
 
 ## History
 
-Dimple was developed originally by Lyric Labs under the DARPA funded research that resulted in the GP5 processor, which was designed to accelerate discrete belief propagation operation on factor graphs. Dimple was later extended to support non-BP forms of inference.
+Dimple was developed originally by Lyric Labs under DARPA funded research that resulted in the experimental GP5 processor, designed to accelerate discrete belief propagation operation on factor graphs. Dimple was later extended to support non-BP forms of inference.
 
 ## Status
 
 Dimple is currently in stasis. No active development is currently planned other than to push out an official release of what is currently on the master branch.
 
+## Support
+
+Questions and issues can be posted either to the [dimple-users][dimple-users] Google group or submitted as an issue on this project. (Note that the full bug list lives on an internal bugzilla server)
+
+Any release announcements or other news will be posted to [dimple-users][dimple-users].
+
+[dimple-users]: https://groups.google.com/forum/#!forum/dimple-users
 
 
 
